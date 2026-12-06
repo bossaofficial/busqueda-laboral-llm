@@ -1,0 +1,21 @@
+# Nunca subir datos personales ni artefactos de una instalación de career-ops
+cv.md
+article-digest.md
+voice-dna.md
+config/
+data/
+reports/
+output/
+jds/
+documents/
+interview-prep/
+writing-samples/
+batch/
+portals.yml
+*.pdf
+*.docx
+.env
+.env.*
+.claude/settings.local.json
+local/.venv/
+node_modules/
